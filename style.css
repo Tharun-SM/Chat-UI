@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.chatui{
+    background-color: rgb(16, 16, 76);
+    height: 100vh;
+    display: flex;
+}
+.items{
+    width: 25%;
+    background-color: black;
+    height: 100vh;
+    margin: 0;
+    color: white;
+    border-right: solid ;
+    border-color: grey;
+
+}
+.names{
+    color: white;
+    background-color: rgb(132, 118, 118);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    font-weight: bold;
+
+}
+.right{
+    
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+   
+    padding: 40px 40px;
+
+}
+.convo{
+    background-color: rgb(78, 235, 78);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    color: green;
+}
+.Reply{
+    background-color: rgb(78, 159, 235);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.names:hover{
+    background-color: rgb(77, 81, 201);
+
+}
+.chat {
+    height: 100vh;
+    background-color: #0b0b4f;
+     
+    width: 40%;
+}
+
+
+.search {
+    position: absolute;
+    bottom: 20px;       
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 45px;        
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+}
+
+
